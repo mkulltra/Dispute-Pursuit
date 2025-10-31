@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dispute Pursuit - Settle it with Smarts</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f48c25",
+              "background-light": "#f8f7f5",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              "display": ["Spline Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-white">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center p-4 md:p-8">
+<main class="layout-container flex h-full grow flex-col justify-center">
+<div class="layout-content-container flex flex-col items-center gap-10 lg:gap-16">
+<!-- Hero Section -->
+<div class="@container w-full max-w-4xl">
+<div class="flex flex-col items-center justify-center gap-6 px-4 py-10 text-center @[864px]:flex-row @[864px]:gap-8">
+<div class="w-full max-w-xs bg-center bg-no-repeat aspect-square bg-contain rounded-xl @[864px]:w-full @[864px]:max-w-none @[864px]:min-w-[300px]" data-alt="Stylized graphic of a trophy and a question mark, representing a trivia challenge" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkN5RVRmWKbAScjdwDsgQSG_E_8foArFpeWKBHmGXBrn-UnOnOBJqD2m5PhWN7E0uiheVWk8yLuq1xRe-M3Wq5GPZurwATQKE7CJoz6AZhJcI9-6WZ1nxt8uLZRLYFuz2_6PzSM5FweHz6XI4mVoaxWMnkvGleZFZNCi6pINCVfECdjMlNnM2UboJK3OpixKTDbtITpmtiuHXkxa_5lelwQscWvPEulQSCKlfHm76NLyxE12IwbKgaql5Xubq-WUg_nZ1iEB3xpNZ-");'></div>
+<div class="flex flex-col items-center gap-6 @[864px]:items-start @[864px]:text-left">
+<div class="flex flex-col gap-2">
+<h1 class="text-4xl font-black leading-tight tracking-[-0.033em] dark:text-white @[480px]:text-5xl">Robert &amp; Krystal Dispute Pursuit</h1>
+<h2 class="text-base font-normal leading-normal text-gray-600 dark:text-gray-300 @[480px]:text-lg">Settle it with smarts. Answer trivia, earn points, and declare a winner to settle the dispute once and for all.</h2>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature/Instructions Section -->
+<div class="flex w-full max-w-4xl flex-col gap-10 px-4 py-10">
+<div class="flex flex-col gap-4 text-center">
+<h3 class="text-3xl font-bold leading-tight tracking-tight dark:text-white @[480px]:text-4xl">Settle Your Dispute</h3>
+<p class="mx-auto max-w-2xl text-base font-normal leading-normal text-gray-600 dark:text-gray-300">Follow these simple steps to find out who's right.</p>
+</div>
+<div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+<div class="flex flex-1 flex-col gap-3 rounded-xl border border-gray-200 bg-white/50 p-6 text-center dark:border-white/10 dark:bg-white/5">
+<div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">quiz</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-lg font-bold leading-tight dark:text-white">Answer Questions</h4>
+<p class="text-sm font-normal leading-normal text-gray-500 dark:text-gray-400">Each player takes turns answering challenging trivia questions across various categories.</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-3 rounded-xl border border-gray-200 bg-white/50 p-6 text-center dark:border-white/10 dark:bg-white/5">
+<div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">star</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-lg font-bold leading-tight dark:text-white">Earn Points</h4>
+<p class="text-sm font-normal leading-normal text-gray-500 dark:text-gray-400">For every correct answer, you'll earn points and get one step closer to victory.</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-3 rounded-xl border border-gray-200 bg-white/50 p-6 text-center dark:border-white/10 dark:bg-white/5">
+<div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">military_tech</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-lg font-bold leading-tight dark:text-white">Declare a Winner</h4>
+<p class="text-sm font-normal leading-normal text-gray-500 dark:text-gray-400">The player with the most points at the end is crowned the winner and officially settles the dispute.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Player Input and CTA Section -->
+<div class="flex w-full max-w-4xl flex-col items-center gap-8 rounded-xl bg-gray-100 p-6 dark:bg-white/5 md:p-10">
+<div class="flex w-full max-w-2xl flex-col flex-wrap items-center justify-center gap-4 md:flex-row md:items-end">
+<label class="flex w-full flex-col md:min-w-40 md:flex-1">
+<p class="pb-2 text-base font-medium leading-normal dark:text-white">Player 1 Name</p>
+<input class="form-input h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-gray-300 bg-background-light p-4 text-base font-normal leading-normal placeholder:text-gray-400 focus:border-primary focus:outline-0 focus:ring-2 focus:ring-primary/50 dark:border-white/20 dark:bg-background-dark dark:text-white dark:placeholder:text-gray-500 dark:focus:border-primary" placeholder="Enter name" value="Robert"/>
+</label>
+<label class="flex w-full flex-col md:min-w-40 md:flex-1">
+<p class="pb-2 text-base font-medium leading-normal dark:text-white">Player 2 Name</p>
+<input class="form-input h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-gray-300 bg-background-light p-4 text-base font-normal leading-normal placeholder:text-gray-400 focus:border-primary focus:outline-0 focus:ring-2 focus:ring-primary/50 dark:border-white/20 dark:bg-background-dark dark:text-white dark:placeholder:text-gray-500 dark:focus:border-primary" placeholder="Enter name" value="Krystal"/>
+</label>
+</div>
+<button class="flex h-12 min-w-[84px] w-full max-w-sm cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-5 text-base font-bold leading-normal tracking-[0.015em] text-background-dark transition-transform hover:scale-105">
+<span class="truncate">Begin the Pursuit</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</body></html>
